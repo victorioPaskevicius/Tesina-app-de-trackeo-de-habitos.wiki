@@ -25,3 +25,7 @@
 * Inserciones, actualizaciones y eliminaciones de registros
 
 * Consultas para estadísticas y seguimiento diario
+
+
+## Enlace a la planilla de testing:
+https://docs.google.com/spreadsheets/d/1h8BDFZCS65-ioSNV-7Rtss3nuyWggeW3lVopyKRLCx0/edit?gid=1883907485#gid=1883907485
