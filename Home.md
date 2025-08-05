@@ -1,4 +1,4 @@
-#Habit Tracker App
+# Habit Tracker App
 
 **Habit Tracker App** es una aplicación web que permite a los usuarios crear, gestionar y seguir hábitos diarios de manera sencilla. El objetivo es ayudar a formar hábitos positivos mediante una interfaz intuitiva y un sistema de seguimiento progresivo.
 
