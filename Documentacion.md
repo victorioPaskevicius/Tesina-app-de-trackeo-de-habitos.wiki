@@ -2,7 +2,6 @@
 
 Esta sección proporciona una descripción detallada del proyecto **Habit Tracker App**, su propósito, funcionalidades, y el flujo de trabajo general.
 
----
 
 ## Objetivo del Proyecto
 
@@ -33,7 +32,6 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 5. **Base de Datos**
    - Los datos del usuario y sus hábitos se almacenan de manera segura en una base de datos MySQL, permitiendo la persistencia y el acceso desde múltiples dispositivos.
 
----
 
 ## Flujo de Trabajo General
 
@@ -49,7 +47,6 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 4. **Visualización de estadísticas:**
    - A medida que se completan hábitos, el usuario puede ver gráficos y estadísticas sobre su rendimiento en tiempo real.
 
----
 
 ## Tecnologías y Herramientas Utilizadas
 
@@ -58,7 +55,6 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 - **MySQL**: Sistema de gestión de bases de datos relacional donde se almacenan los datos de los usuarios y sus hábitos.
 - **HTML, CSS, JavaScript**: Tecnologías de frontend utilizadas para construir la interfaz de usuario.
 
----
 
 ## Proceso de Desarrollo
 
@@ -79,14 +75,13 @@ Este proyecto se desarrolla utilizando una metodología ágil, con entregas incr
 5. **Fase de Lanzamiento**:
    - Despliegue de la aplicación en el servidor de producción y monitoreo de la app.
 
----
 
 ## Impacto Esperado
 
 El **Habit Tracker App** tiene como objetivo impactar positivamente en la vida de los usuarios al ofrecerles una herramienta para mejorar su autocontrol, motivación y hábitos diarios. A largo plazo, se espera que los usuarios logren una mayor consistencia en sus hábitos, mejoren su salud mental y física, y obtengan una mayor productividad en sus actividades diarias.
 
 
-## 💡 Contribuciones
+## Contribuciones
 
 Si deseas contribuir al proyecto, puedes hacerlo siguiendo los siguientes pasos:
 1. **Fork** el repositorio.
