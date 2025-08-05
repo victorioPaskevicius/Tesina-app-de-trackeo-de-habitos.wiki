@@ -14,7 +14,7 @@ Esta sección proporciona una descripción detallada del proyecto **Habit Tracke
 - Proporcionar una interfaz sencilla para mantener el seguimiento de actividades diarias.
 
 
-## 📊 Características Principales
+## Características Principales
 
 La aplicación cuenta con varias funcionalidades clave, todas orientadas a facilitar el seguimiento y gestión de los hábitos del usuario:
 
@@ -35,7 +35,7 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 
 ---
 
-## 🧭 Flujo de Trabajo General
+## Flujo de Trabajo General
 
 1. **Inicio de sesión:**
    - El usuario se registra en la aplicación creando una cuenta con su nombre y correo electrónico.
@@ -51,7 +51,7 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 
 ---
 
-## 📌 Tecnologías y Herramientas Utilizadas
+## Tecnologías y Herramientas Utilizadas
 
 - **XAMPP**: Entorno de desarrollo local que incluye Apache y MySQL, utilizado para crear un servidor local y gestionar la base de datos.
 - **Flask**: Framework ligero de Python utilizado para construir el backend de la aplicación y gestionar las rutas.
@@ -60,7 +60,7 @@ La aplicación cuenta con varias funcionalidades clave, todas orientadas a facil
 
 ---
 
-## 🛠️ Proceso de Desarrollo
+## Proceso de Desarrollo
 
 Este proyecto se desarrolla utilizando una metodología ágil, con entregas incrementales y pruebas continuas. El enfoque es iterativo, por lo que el proyecto se va mejorando con cada versión.
 
@@ -81,32 +81,10 @@ Este proyecto se desarrolla utilizando una metodología ágil, con entregas incr
 
 ---
 
-## 📈 Impacto Esperado
+## Impacto Esperado
 
 El **Habit Tracker App** tiene como objetivo impactar positivamente en la vida de los usuarios al ofrecerles una herramienta para mejorar su autocontrol, motivación y hábitos diarios. A largo plazo, se espera que los usuarios logren una mayor consistencia en sus hábitos, mejoren su salud mental y física, y obtengan una mayor productividad en sus actividades diarias.
 
----
-
-## 📅 Cronograma de Desarrollo
-
-El proyecto sigue el siguiente cronograma de trabajo:
-
-| Fase                     | Duración Estimada | Fecha de Inicio | Fecha de Finalización |
-|--------------------------|-------------------|-----------------|-----------------------|
-| Planificación            | 2 semanas         | 01/08/2025      | 15/08/2025            |
-| Diseño                   | 3 semanas         | 16/08/2025      | 05/09/2025            |
-| Implementación           | 6 semanas         | 06/09/2025      | 15/10/2025            |
-| Testing                  | 2 semanas         | 16/10/2025      | 30/10/2025            |
-| Lanzamiento              | 1 semana          | 01/11/2025      | 07/11/2025            |
-
----
-
-## 🚀 Estado Actual del Proyecto
-
-- **Fase en que se encuentra**: El proyecto está en la fase de implementación, donde se están creando las funcionalidades principales como el registro de hábitos, las estadísticas de progreso, y el seguimiento diario.
-- **Próximos pasos**: Terminar el backend, implementar la funcionalidad de estadísticas y comenzar con las pruebas de usuario.
-
----
 
 ## 💡 Contribuciones
 
@@ -116,7 +94,5 @@ Si deseas contribuir al proyecto, puedes hacerlo siguiendo los siguientes pasos:
 3. Realiza tus cambios y envíalos como **Pull Request**.
 
 Para más detalles, consulta la sección de **Contributing Guidelines** en el repositorio.
-
----
 
 ¡Gracias por interesarte en el proyecto Habit Tracker App! Si tienes alguna duda o sugerencia, no dudes en contactarnos.
