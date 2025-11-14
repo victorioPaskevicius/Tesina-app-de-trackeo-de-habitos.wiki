@@ -88,6 +88,14 @@ Si deseas contribuir al proyecto, puedes hacerlo siguiendo los siguientes pasos:
 2. **Clona** tu fork a tu máquina local.
 3. Realiza tus cambios y envíalos como **Pull Request**.
 
+## Sprints
+
+Sprint 0: https://docs.google.com/document/d/1_J_y0vv8U5QIiRMVXif0L4dmMcWftANLvtTudVCtog8/edit?usp=classroom_web&authuser=0
+Sprint 1: https://docs.google.com/document/d/1QqRv3EhePbhLuGGtfJ47GPn_lQttWEtgE6YN00dKRz4/edit?usp=classroom_web&authuser=0
+Sprint 2: https://github.com/victorioPaskevicius/Tesina-app-de-trackeo-de-habitos.git?authuser=0
+Sprint 3: https://docs.google.com/document/d/1ncLEeWEu1QVQcXftb4n0gGYt1gsC4YYQCztXwNrQc44/edit?usp=classroom_web&authuser=0
+
+
 Para más detalles, consulta la sección de **Contributing Guidelines** en el repositorio.
 
 ¡Gracias por interesarte en el proyecto Habit Tracker App! Si tienes alguna duda o sugerencia, no dudes en contactarnos.
